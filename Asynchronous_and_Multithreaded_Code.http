@@ -1,0 +1,6 @@
+@Asynchronous_and_Multithreaded_Code_HostAddress = http://localhost:5128
+
+GET {{Asynchronous_and_Multithreaded_Code_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
